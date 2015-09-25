@@ -1,4 +1,3 @@
-### Javascript
 *Applies to js, ES5, ES6, "ES2015", babel-js*
 
 ## Table of Contents
